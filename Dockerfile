@@ -1,4 +1,4 @@
-FROM composer:2.10.2@sha256:d020706319701a44468968321dccd0fce6620190159a7a9ec195d78e6e971c71 AS build-env
+FROM composer:2.11.3@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS build-env
 
 ENV PHP_EXTENSIONS="bcmath intl xsl"
 
