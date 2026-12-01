@@ -212,16 +212,16 @@
         },
         {
             "name": "monolog/monolog",
-            "version": "3.12.1",
+            "version": "3.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Seldaek/monolog.git",
-                "reference": "d7059e4c691d05ea1222b5124bed0f961be46e15"
+                "reference": "1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Seldaek/monolog/zipball/d7059e4c691d05ea1222b5124bed0f961be46e15",
-                "reference": "d7059e4c691d05ea1222b5124bed0f961be46e15",
+                "url": "https://api.github.com/repos/Seldaek/monolog/zipball/1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac",
+                "reference": "1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac",
                 "shasum": ""
             },
             "require": {
@@ -301,7 +301,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Seldaek/monolog/issues",
-                "source": "https://github.com/Seldaek/monolog/tree/3.12.1"
+                "source": "https://github.com/Seldaek/monolog/tree/3.13.0"
             },
             "funding": [
                 {
@@ -313,7 +313,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-29T19:21:12+00:00"
+            "time": "2026-11-16T10:43:05+00:00"
         },
         {
             "name": "netresearch/jsonmapper",
@@ -2152,21 +2152,21 @@
         },
         {
             "name": "reload/jira-security-issue",
-            "version": "v2.0.15",
+            "version": "v2.0.17",
             "source": {
                 "type": "git",
                 "url": "https://github.com/reload/jira-security-issue.git",
-                "reference": "7417dfd5eebab554b328f3d227d6975cc7c28bb7"
+                "reference": "708c6838eb61fd5778d33b0c725f0306650de651"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/reload/jira-security-issue/zipball/7417dfd5eebab554b328f3d227d6975cc7c28bb7",
-                "reference": "7417dfd5eebab554b328f3d227d6975cc7c28bb7",
+                "url": "https://api.github.com/repos/reload/jira-security-issue/zipball/708c6838eb61fd5778d33b0c725f0306650de651",
+                "reference": "708c6838eb61fd5778d33b0c725f0306650de651",
                 "shasum": ""
             },
             "require": {
                 "lesstif/php-jira-rest-client": "^5.11",
-                "php": ">=8.3.0 <8.5",
+                "php": ">=8.4.0 <8.6",
                 "webignition/symfony-console-typed-input": "^0.6"
             },
             "require-dev": {
@@ -2193,9 +2193,9 @@
             "description": "Create Jira issues if it doesn't exist",
             "support": {
                 "issues": "https://github.com/reload/jira-security-issue/issues",
-                "source": "https://github.com/reload/jira-security-issue/tree/v2.0.15"
+                "source": "https://github.com/reload/jira-security-issue/tree/v2.0.17"
             },
-            "time": "2026-11-02T05:10:49+00:00"
+            "time": "2026-11-10T07:21:34+00:00"
         },
         {
             "name": "revolt/event-loop",
