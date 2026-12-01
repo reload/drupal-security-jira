@@ -3977,22 +3977,22 @@
         },
         {
             "name": "phpro/grumphp-shim",
-            "version": "v2.26.0",
+            "version": "v2.27.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpro/grumphp-shim.git",
-                "reference": "d04417ff48da08a8ce6025a4f94561b34a98ff17"
+                "reference": "78ba206e81df1605afbe757f084c0d20b29e206b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpro/grumphp-shim/zipball/d04417ff48da08a8ce6025a4f94561b34a98ff17",
-                "reference": "d04417ff48da08a8ce6025a4f94561b34a98ff17",
+                "url": "https://api.github.com/repos/phpro/grumphp-shim/zipball/78ba206e81df1605afbe757f084c0d20b29e206b",
+                "reference": "78ba206e81df1605afbe757f084c0d20b29e206b",
                 "shasum": ""
             },
             "require": {
                 "composer-plugin-api": "~2.0",
                 "ext-json": "*",
-                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "replace": {
                 "phpro/grumphp": "self.version"
@@ -4030,9 +4030,9 @@
             "description": "GrumPHP Phar distribution",
             "support": {
                 "issues": "https://github.com/phpro/grumphp-shim/issues",
-                "source": "https://github.com/phpro/grumphp-shim/tree/v2.26.0"
+                "source": "https://github.com/phpro/grumphp-shim/tree/v2.27.2"
             },
-            "time": "2026-10-16T13:23:29+00:00"
+            "time": "2026-11-20T12:06:04+00:00"
         },
         {
             "name": "phpstan/extension-installer",
